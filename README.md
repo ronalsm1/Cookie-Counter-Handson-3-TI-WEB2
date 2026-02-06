@@ -2,9 +2,9 @@ Nama    : Ronald Saut Manurung
 NIM     : 2481022
 Prodi   : Teknik Informatika
 
-Eksperimen 1
-sessionTest: hilang
-persistentTest: ada
+Eksperimen 1 <br>
+sessionTest: hilang <br>
+persistentTest: ada <br>
 
 Eksperimen 2
 | Halaman                     | cookieRoot | cookieAdmin  |
@@ -19,11 +19,11 @@ Cookie dengan Path=/admin akan dikirim ke:
 - /profile ✗
 - / ✗
 
-Eksperimen 3
-Cookie Secure tersimpan di localhost HTTP? Ya
-Mengapa bisa tersimpan? Karena browser modern memberikan pengecualian khusus untuk localhost atau 127.0.0.1 agar developer bisa mengetes fitur keamanan tanpa harus setup SSL/HTTPS yang ribet di komputer sendiri. Jika di website asli, ini pasti ditolak jika tidak pakai HTTPS.
+Eksperimen 3 <br>
+Cookie Secure tersimpan di localhost HTTP? Ya <br>
+Mengapa bisa tersimpan? Karena browser modern memberikan pengecualian khusus untuk localhost atau 127.0.0.1 agar developer bisa mengetes fitur keamanan tanpa harus setup SSL/HTTPS yang ribet di komputer sendiri. Jika di website asli, ini pasti ditolak jika tidak pakai HTTPS. <br>
 
-**Pertanyaan Refleksi**
+**Pertanyaan Refleksi** <br>
 Jawab pertanyaan berikut di bagian "Catatan Eksperimen":
 1. **Mengapa session cookie (tanpa Max-Age) berguna untuk login?**
 Jawaban: Karena session cookie otomatis terhapus saat pengguna menutup browser. Ini meningkatkan keamanan, terutama jika pengguna lupa logout di warnet atau kampus. Saat browser ditutup, sesi login hilang, sehingga orang berikutnya tidak bisa mengakses akun tersebut.
